@@ -138,7 +138,6 @@ Ordered roadmap with reasoning traces
 | ODM | Mongoose | 8.2.1 |
 | File Parsing | pdf-parse | 1.1.1 |
 | LLM Primary | Groq — Llama 3.3 70B | llama-3.3-70b-versatile |
-| LLM Fallback | OpenAI GPT-4o | gpt-4o |
 
 ---
 
