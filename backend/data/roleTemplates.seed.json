@@ -1,0 +1,149 @@
+[
+  {
+    "templateId": "junior-software-engineer",
+    "title": "Junior Software Engineer",
+    "domain": "backend",
+    "description": "Entry-level backend software engineering role focused on building and maintaining server-side applications, REST APIs, and databases.",
+    "requiredSkills": [
+      { "skillId": "python", "importance": "required" },
+      { "skillId": "git", "importance": "required" },
+      { "skillId": "sql", "importance": "required" },
+      { "skillId": "linux", "importance": "required" },
+      { "skillId": "nodejs", "importance": "preferred" },
+      { "skillId": "postgresql", "importance": "preferred" },
+      { "skillId": "rest-api", "importance": "preferred" },
+      { "skillId": "unit-testing", "importance": "preferred" },
+      { "skillId": "docker", "importance": "preferred" }
+    ]
+  },
+  {
+    "templateId": "senior-software-engineer",
+    "title": "Senior Software Engineer",
+    "domain": "backend",
+    "description": "Senior-level engineering role responsible for architecture decisions, system design, mentoring junior engineers, and leading complex backend projects.",
+    "requiredSkills": [
+      { "skillId": "python", "importance": "required" },
+      { "skillId": "system-design", "importance": "required" },
+      { "skillId": "microservices", "importance": "required" },
+      { "skillId": "postgresql", "importance": "required" },
+      { "skillId": "docker", "importance": "required" },
+      { "skillId": "cicd", "importance": "required" },
+      { "skillId": "authentication", "importance": "required" },
+      { "skillId": "unit-testing", "importance": "required" },
+      { "skillId": "message-queues", "importance": "preferred" },
+      { "skillId": "kubernetes", "importance": "preferred" },
+      { "skillId": "api-design", "importance": "preferred" },
+      { "skillId": "caching", "importance": "preferred" }
+    ]
+  },
+  {
+    "templateId": "frontend-developer",
+    "title": "Frontend Developer",
+    "domain": "frontend",
+    "description": "Builds responsive, accessible, and performant user interfaces using modern JavaScript frameworks. Collaborates closely with designers and backend engineers.",
+    "requiredSkills": [
+      { "skillId": "html", "importance": "required" },
+      { "skillId": "css", "importance": "required" },
+      { "skillId": "javascript", "importance": "required" },
+      { "skillId": "react", "importance": "required" },
+      { "skillId": "responsive-design", "importance": "required" },
+      { "skillId": "rest-api", "importance": "required" },
+      { "skillId": "git", "importance": "required" },
+      { "skillId": "typescript", "importance": "preferred" },
+      { "skillId": "tailwind", "importance": "preferred" },
+      { "skillId": "figma", "importance": "preferred" }
+    ]
+  },
+  {
+    "templateId": "data-analyst",
+    "title": "Data Analyst",
+    "domain": "data",
+    "description": "Transforms raw business data into actionable insights through analysis, visualization, and reporting. Works with SQL, Excel, and BI tools to support decision-making.",
+    "requiredSkills": [
+      { "skillId": "data-analysis", "importance": "required" },
+      { "skillId": "sql", "importance": "required" },
+      { "skillId": "excel", "importance": "required" },
+      { "skillId": "data-visualization", "importance": "required" },
+      { "skillId": "statistics", "importance": "required" },
+      { "skillId": "power-bi", "importance": "preferred" },
+      { "skillId": "tableau", "importance": "preferred" },
+      { "skillId": "python", "importance": "preferred" },
+      { "skillId": "data-cleaning", "importance": "preferred" },
+      { "skillId": "sql-analytics", "importance": "preferred" }
+    ]
+  },
+  {
+    "templateId": "devops-engineer",
+    "title": "DevOps Engineer",
+    "domain": "devops",
+    "description": "Builds and maintains the infrastructure, deployment pipelines, and reliability systems that enable engineering teams to ship software safely and frequently.",
+    "requiredSkills": [
+      { "skillId": "linux", "importance": "required" },
+      { "skillId": "docker", "importance": "required" },
+      { "skillId": "cicd", "importance": "required" },
+      { "skillId": "cloud-fundamentals", "importance": "required" },
+      { "skillId": "bash", "importance": "required" },
+      { "skillId": "version-control", "importance": "required" },
+      { "skillId": "monitoring", "importance": "required" },
+      { "skillId": "kubernetes", "importance": "preferred" },
+      { "skillId": "terraform", "importance": "preferred" },
+      { "skillId": "aws", "importance": "preferred" },
+      { "skillId": "networking", "importance": "preferred" },
+      { "skillId": "security", "importance": "preferred" }
+    ]
+  },
+  {
+    "templateId": "hr-coordinator",
+    "title": "HR Coordinator",
+    "domain": "soft-skills",
+    "description": "Supports day-to-day human resources operations including recruitment coordination, employee onboarding, records management, and HR compliance. A non-technical desk role.",
+    "requiredSkills": [
+      { "skillId": "communication", "importance": "required" },
+      { "skillId": "employee-relations", "importance": "required" },
+      { "skillId": "recruitment", "importance": "required" },
+      { "skillId": "hris", "importance": "required" },
+      { "skillId": "microsoft-office", "importance": "required" },
+      { "skillId": "time-management", "importance": "required" },
+      { "skillId": "conflict-resolution", "importance": "preferred" },
+      { "skillId": "training-development", "importance": "preferred" },
+      { "skillId": "data-entry", "importance": "preferred" }
+    ]
+  },
+  {
+    "templateId": "warehouse-supervisor",
+    "title": "Warehouse Supervisor",
+    "domain": "operations",
+    "description": "Oversees daily warehouse operations including receiving, storage, picking, packing, and shipping. Manages a team of warehouse operatives and ensures safety compliance. A labor and operational role.",
+    "requiredSkills": [
+      { "skillId": "warehouse-ops", "importance": "required" },
+      { "skillId": "inventory-management", "importance": "required" },
+      { "skillId": "health-safety", "importance": "required" },
+      { "skillId": "team-leadership", "importance": "required" },
+      { "skillId": "forklift", "importance": "required" },
+      { "skillId": "quality-control", "importance": "required" },
+      { "skillId": "communication", "importance": "required" },
+      { "skillId": "microsoft-office", "importance": "preferred" },
+      { "skillId": "process-improvement", "importance": "preferred" },
+      { "skillId": "supply-chain", "importance": "preferred" }
+    ]
+  },
+  {
+    "templateId": "operations-manager",
+    "title": "Operations Manager",
+    "domain": "operations",
+    "description": "Leads cross-functional operational teams to deliver business objectives. Responsible for process improvement, budget management, vendor relationships, and team performance. A senior non-technical management role.",
+    "requiredSkills": [
+      { "skillId": "project-management", "importance": "required" },
+      { "skillId": "team-leadership", "importance": "required" },
+      { "skillId": "budgeting", "importance": "required" },
+      { "skillId": "process-improvement", "importance": "required" },
+      { "skillId": "vendor-management", "importance": "required" },
+      { "skillId": "communication", "importance": "required" },
+      { "skillId": "agile", "importance": "preferred" },
+      { "skillId": "supply-chain", "importance": "preferred" },
+      { "skillId": "sap", "importance": "preferred" },
+      { "skillId": "data-analysis", "importance": "preferred" },
+      { "skillId": "microsoft-office", "importance": "preferred" }
+    ]
+  }
+]

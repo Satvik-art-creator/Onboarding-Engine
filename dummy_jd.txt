@@ -1,0 +1,5 @@
+Senior Python Developer
+Requirements:
+- Strong Python skills
+- Experience with Docker and AWS
+- Knowledge of React is a plus

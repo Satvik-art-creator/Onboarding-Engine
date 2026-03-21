@@ -1,0 +1,1398 @@
+[
+  {
+    "courseId": "html-css-fundamentals",
+    "title": "HTML & CSS Fundamentals",
+    "description": "Build the foundation of web development. Covers semantic HTML5 structure, CSS3 styling, the box model, flexbox, and grid layouts.",
+    "skillsCovered": [
+      "html",
+      "css"
+    ],
+    "prerequisites": [],
+    "domain": "frontend",
+    "level": "beginner",
+    "durationHours": 8,
+    "tags": [
+      "web",
+      "markup",
+      "styling",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "javascript-fundamentals",
+    "title": "JavaScript Fundamentals",
+    "description": "Core JavaScript programming — variables, functions, DOM manipulation, async/await, and ES6+ syntax. The prerequisite for all frontend frameworks.",
+    "skillsCovered": [
+      "javascript"
+    ],
+    "prerequisites": [],
+    "domain": "frontend",
+    "level": "beginner",
+    "durationHours": 10,
+    "tags": [
+      "programming",
+      "web",
+      "scripting",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "responsive-design-essentials",
+    "title": "Responsive Design Essentials",
+    "description": "Mobile-first design principles, media queries, fluid layouts, and accessibility basics. Covers Tailwind CSS utility classes and Sass preprocessing.",
+    "skillsCovered": [
+      "responsive-design",
+      "tailwind",
+      "sass"
+    ],
+    "prerequisites": [
+      "html-css-fundamentals"
+    ],
+    "domain": "frontend",
+    "level": "beginner",
+    "durationHours": 6,
+    "tags": [
+      "design",
+      "mobile",
+      "accessibility",
+      "css"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "react-fundamentals",
+    "title": "React Fundamentals",
+    "description": "Component-based UI development with React. Covers JSX, props, state, hooks (useState, useEffect), and component lifecycle.",
+    "skillsCovered": [
+      "react"
+    ],
+    "prerequisites": [
+      "javascript-fundamentals"
+    ],
+    "domain": "frontend",
+    "level": "intermediate",
+    "durationHours": 12,
+    "tags": [
+      "react",
+      "ui",
+      "components",
+      "hooks"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "typescript-essentials",
+    "title": "TypeScript Essentials",
+    "description": "Static typing for JavaScript — types, interfaces, generics, enums, and TypeScript configuration. Improves code reliability and IDE support.",
+    "skillsCovered": [
+      "typescript"
+    ],
+    "prerequisites": [
+      "javascript-fundamentals"
+    ],
+    "domain": "frontend",
+    "level": "intermediate",
+    "durationHours": 8,
+    "tags": [
+      "typescript",
+      "types",
+      "javascript",
+      "static-typing"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "react-advanced",
+    "title": "Advanced React & State Management",
+    "description": "Advanced patterns in React — context API, Redux Toolkit, performance optimization, memoization, and testing with Jest and React Testing Library.",
+    "skillsCovered": [
+      "redux",
+      "jest"
+    ],
+    "prerequisites": [
+      "react-fundamentals",
+      "typescript-essentials"
+    ],
+    "domain": "frontend",
+    "level": "advanced",
+    "durationHours": 14,
+    "tags": [
+      "react",
+      "redux",
+      "testing",
+      "performance"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "nextjs-development",
+    "title": "Next.js Application Development",
+    "description": "Full-stack React applications with Next.js — server-side rendering, static generation, API routes, and deployment strategies.",
+    "skillsCovered": [
+      "nextjs"
+    ],
+    "prerequisites": [
+      "react-fundamentals"
+    ],
+    "domain": "frontend",
+    "level": "advanced",
+    "durationHours": 12,
+    "tags": [
+      "nextjs",
+      "ssr",
+      "fullstack",
+      "react"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "api-integration-frontend",
+    "title": "API Integration for Frontend",
+    "description": "Consuming REST and GraphQL APIs in frontend applications. Covers fetch, axios, error handling, loading states, and authentication flows.",
+    "skillsCovered": [
+      "rest-api",
+      "graphql"
+    ],
+    "prerequisites": [
+      "javascript-fundamentals"
+    ],
+    "domain": "frontend",
+    "level": "intermediate",
+    "durationHours": 7,
+    "tags": [
+      "api",
+      "rest",
+      "graphql",
+      "integration"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "python-fundamentals",
+    "title": "Python Fundamentals",
+    "description": "Core Python programming — syntax, data types, control flow, functions, modules, and file I/O. Designed for learners with no prior Python experience.",
+    "skillsCovered": [
+      "python"
+    ],
+    "prerequisites": [],
+    "domain": "backend",
+    "level": "beginner",
+    "durationHours": 8,
+    "tags": [
+      "python",
+      "programming",
+      "scripting",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "sql-fundamentals",
+    "title": "SQL Fundamentals",
+    "description": "Relational database concepts and SQL — SELECT, JOIN, GROUP BY, subqueries, transactions, and basic schema design.",
+    "skillsCovered": [
+      "sql"
+    ],
+    "prerequisites": [],
+    "domain": "backend",
+    "level": "beginner",
+    "durationHours": 6,
+    "tags": [
+      "sql",
+      "databases",
+      "queries",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "git-version-control",
+    "title": "Git & Version Control",
+    "description": "Git fundamentals — commits, branching, merging, rebasing, pull requests, and collaborative workflows with GitHub and GitLab.",
+    "skillsCovered": [
+      "git"
+    ],
+    "prerequisites": [],
+    "domain": "backend",
+    "level": "beginner",
+    "durationHours": 5,
+    "tags": [
+      "git",
+      "version-control",
+      "collaboration",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "linux-fundamentals",
+    "title": "Linux & Shell Fundamentals",
+    "description": "Core Linux commands, file system navigation, permissions, process management, and shell scripting basics. Foundation for DevOps and backend work.",
+    "skillsCovered": [
+      "linux"
+    ],
+    "prerequisites": [],
+    "domain": "backend",
+    "level": "beginner",
+    "durationHours": 6,
+    "tags": [
+      "linux",
+      "shell",
+      "cli",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "nodejs-fundamentals",
+    "title": "Node.js Fundamentals",
+    "description": "Server-side JavaScript with Node.js — modules, event loop, streams, npm ecosystem, and building basic HTTP servers.",
+    "skillsCovered": [
+      "nodejs"
+    ],
+    "prerequisites": [
+      "javascript-fundamentals"
+    ],
+    "domain": "backend",
+    "level": "intermediate",
+    "durationHours": 9,
+    "tags": [
+      "nodejs",
+      "server",
+      "javascript",
+      "runtime"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "express-api-development",
+    "title": "Express.js API Development",
+    "description": "Building REST APIs with Express.js — routing, middleware, request validation, error handling, and API design best practices.",
+    "skillsCovered": [
+      "express",
+      "api-design"
+    ],
+    "prerequisites": [
+      "nodejs-fundamentals"
+    ],
+    "domain": "backend",
+    "level": "intermediate",
+    "durationHours": 10,
+    "tags": [
+      "express",
+      "api",
+      "rest",
+      "backend"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "django-web-development",
+    "title": "Django Web Development",
+    "description": "Full-stack web development with Django — models, views, templates, Django ORM, and REST APIs using Django REST Framework.",
+    "skillsCovered": [
+      "django"
+    ],
+    "prerequisites": [
+      "python-fundamentals"
+    ],
+    "domain": "backend",
+    "level": "intermediate",
+    "durationHours": 12,
+    "tags": [
+      "django",
+      "python",
+      "web",
+      "orm"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "postgresql-database-design",
+    "title": "PostgreSQL & Database Design",
+    "description": "Advanced relational database design with PostgreSQL — normalization, indexing, query optimization, stored procedures, and connection pooling.",
+    "skillsCovered": [
+      "postgresql"
+    ],
+    "prerequisites": [
+      "sql-fundamentals"
+    ],
+    "domain": "backend",
+    "level": "intermediate",
+    "durationHours": 10,
+    "tags": [
+      "postgresql",
+      "databases",
+      "design",
+      "optimization"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "backend-authentication",
+    "title": "Authentication & Authorization",
+    "description": "Implementing secure authentication systems — JWT tokens, OAuth2 flows, session management, role-based access control, and password hashing.",
+    "skillsCovered": [
+      "authentication"
+    ],
+    "prerequisites": [
+      "express-api-development"
+    ],
+    "domain": "backend",
+    "level": "intermediate",
+    "durationHours": 8,
+    "tags": [
+      "security",
+      "jwt",
+      "oauth",
+      "auth"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "backend-testing",
+    "title": "Backend Testing & TDD",
+    "description": "Writing reliable backend code — unit tests, integration tests, test-driven development, mocking, and test coverage reporting with Jest.",
+    "skillsCovered": [
+      "unit-testing"
+    ],
+    "prerequisites": [
+      "express-api-development"
+    ],
+    "domain": "backend",
+    "level": "intermediate",
+    "durationHours": 8,
+    "tags": [
+      "testing",
+      "tdd",
+      "jest",
+      "quality"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "microservices-architecture",
+    "title": "Microservices & System Design",
+    "description": "Decomposing monolithic applications into microservices — service communication, message queues, distributed tracing, and high-level system design patterns.",
+    "skillsCovered": [
+      "microservices",
+      "system-design",
+      "message-queues"
+    ],
+    "prerequisites": [
+      "express-api-development"
+    ],
+    "domain": "backend",
+    "level": "advanced",
+    "durationHours": 16,
+    "tags": [
+      "microservices",
+      "architecture",
+      "distributed",
+      "system-design"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "data-analysis-fundamentals",
+    "title": "Data Analysis Fundamentals",
+    "description": "Introduction to data analysis — understanding datasets, identifying patterns, data cleaning techniques, and communicating findings effectively.",
+    "skillsCovered": [
+      "data-analysis",
+      "data-cleaning"
+    ],
+    "prerequisites": [],
+    "domain": "data",
+    "level": "beginner",
+    "durationHours": 7,
+    "tags": [
+      "data",
+      "analysis",
+      "fundamentals",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "excel-for-data",
+    "title": "Excel for Data Analysis",
+    "description": "Microsoft Excel for data professionals — pivot tables, VLOOKUP, data validation, conditional formatting, charts, and basic statistical functions.",
+    "skillsCovered": [
+      "excel"
+    ],
+    "prerequisites": [],
+    "domain": "data",
+    "level": "beginner",
+    "durationHours": 5,
+    "tags": [
+      "excel",
+      "spreadsheets",
+      "data",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "statistics-for-data",
+    "title": "Statistics for Data Analysis",
+    "description": "Applied statistics for data work — descriptive statistics, probability distributions, hypothesis testing, correlation, and regression fundamentals.",
+    "skillsCovered": [
+      "statistics"
+    ],
+    "prerequisites": [
+      "data-analysis-fundamentals"
+    ],
+    "domain": "data",
+    "level": "intermediate",
+    "durationHours": 10,
+    "tags": [
+      "statistics",
+      "probability",
+      "regression",
+      "analysis"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "python-for-data",
+    "title": "Python for Data Science",
+    "description": "Data manipulation and analysis with Python — Pandas DataFrames, NumPy arrays, data wrangling, grouping, merging, and exploratory data analysis.",
+    "skillsCovered": [
+      "pandas",
+      "numpy"
+    ],
+    "prerequisites": [
+      "python-fundamentals"
+    ],
+    "domain": "data",
+    "level": "intermediate",
+    "durationHours": 10,
+    "tags": [
+      "python",
+      "pandas",
+      "numpy",
+      "data-science"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "sql-for-analytics",
+    "title": "SQL for Analytics",
+    "description": "Advanced SQL for data analysis — window functions, CTEs, complex aggregations, query performance tuning, and building analytical reports.",
+    "skillsCovered": [
+      "sql-analytics"
+    ],
+    "prerequisites": [
+      "sql-fundamentals"
+    ],
+    "domain": "data",
+    "level": "intermediate",
+    "durationHours": 8,
+    "tags": [
+      "sql",
+      "analytics",
+      "reporting",
+      "advanced"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "data-visualization-fundamentals",
+    "title": "Data Visualization Fundamentals",
+    "description": "Principles of effective data visualization — chart selection, color theory, storytelling with data, and designing dashboards that communicate clearly.",
+    "skillsCovered": [
+      "data-visualization"
+    ],
+    "prerequisites": [
+      "data-analysis-fundamentals"
+    ],
+    "domain": "data",
+    "level": "beginner",
+    "durationHours": 6,
+    "tags": [
+      "visualization",
+      "charts",
+      "dashboards",
+      "storytelling"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "tableau-fundamentals",
+    "title": "Tableau for Business Intelligence",
+    "description": "Building interactive dashboards and reports in Tableau — connecting data sources, calculated fields, filters, parameters, and publishing to Tableau Server.",
+    "skillsCovered": [
+      "tableau"
+    ],
+    "prerequisites": [
+      "data-visualization-fundamentals"
+    ],
+    "domain": "data",
+    "level": "intermediate",
+    "durationHours": 10,
+    "tags": [
+      "tableau",
+      "bi",
+      "dashboards",
+      "visualization"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "power-bi-essentials",
+    "title": "Power BI Essentials",
+    "description": "Business intelligence with Microsoft Power BI — data modeling, DAX formulas, relationships, interactive reports, and Power BI Service deployment.",
+    "skillsCovered": [
+      "power-bi"
+    ],
+    "prerequisites": [
+      "data-visualization-fundamentals"
+    ],
+    "domain": "data",
+    "level": "intermediate",
+    "durationHours": 10,
+    "tags": [
+      "power-bi",
+      "microsoft",
+      "bi",
+      "dax"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "machine-learning-fundamentals",
+    "title": "Machine Learning Fundamentals",
+    "description": "Supervised and unsupervised learning — linear regression, classification, clustering, model evaluation, and building ML pipelines with Scikit-learn.",
+    "skillsCovered": [
+      "machine-learning",
+      "scikit-learn"
+    ],
+    "prerequisites": [
+      "python-for-data",
+      "statistics-for-data"
+    ],
+    "domain": "data",
+    "level": "advanced",
+    "durationHours": 18,
+    "tags": [
+      "ml",
+      "scikit-learn",
+      "modeling",
+      "ai"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "cloud-fundamentals",
+    "title": "Cloud Computing Fundamentals",
+    "description": "Core cloud concepts — IaaS, PaaS, SaaS delivery models, shared responsibility, virtual machines, object storage, and networking basics.",
+    "skillsCovered": [
+      "cloud-fundamentals"
+    ],
+    "prerequisites": [],
+    "domain": "devops",
+    "level": "beginner",
+    "durationHours": 6,
+    "tags": [
+      "cloud",
+      "fundamentals",
+      "aws",
+      "azure",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "bash-scripting",
+    "title": "Bash Scripting & Automation",
+    "description": "Writing effective shell scripts — variables, loops, conditionals, functions, cron jobs, and automating repetitive system administration tasks.",
+    "skillsCovered": [
+      "bash"
+    ],
+    "prerequisites": [
+      "linux-fundamentals"
+    ],
+    "domain": "devops",
+    "level": "beginner",
+    "durationHours": 6,
+    "tags": [
+      "bash",
+      "scripting",
+      "automation",
+      "linux"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "docker-essentials",
+    "title": "Docker Essentials",
+    "description": "Containerization fundamentals — Docker images, containers, Dockerfile authoring, Docker Compose, networking, volumes, and pushing to registries.",
+    "skillsCovered": [
+      "docker"
+    ],
+    "prerequisites": [
+      "linux-fundamentals"
+    ],
+    "domain": "devops",
+    "level": "intermediate",
+    "durationHours": 9,
+    "tags": [
+      "docker",
+      "containers",
+      "devops",
+      "deployment"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "version-control-advanced",
+    "title": "Advanced Git & Branching Strategies",
+    "description": "Professional version control — Git Flow, trunk-based development, rebasing, cherry-picking, resolving conflicts, and GitHub/GitLab CI integration.",
+    "skillsCovered": [
+      "version-control"
+    ],
+    "prerequisites": [
+      "git-version-control"
+    ],
+    "domain": "devops",
+    "level": "intermediate",
+    "durationHours": 6,
+    "tags": [
+      "git",
+      "branching",
+      "github",
+      "collaboration"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "cicd-fundamentals",
+    "title": "CI/CD Pipelines",
+    "description": "Building automated delivery pipelines — GitHub Actions workflows, build stages, automated testing, deployment strategies, and rollback mechanisms.",
+    "skillsCovered": [
+      "cicd"
+    ],
+    "prerequisites": [
+      "docker-essentials"
+    ],
+    "domain": "devops",
+    "level": "intermediate",
+    "durationHours": 10,
+    "tags": [
+      "cicd",
+      "automation",
+      "github-actions",
+      "deployment"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "aws-fundamentals",
+    "title": "AWS Fundamentals",
+    "description": "Core AWS services — EC2, S3, RDS, VPC, IAM, Lambda, and CloudFormation. Covers the AWS Well-Architected Framework and cost management.",
+    "skillsCovered": [
+      "aws"
+    ],
+    "prerequisites": [
+      "cloud-fundamentals"
+    ],
+    "domain": "devops",
+    "level": "intermediate",
+    "durationHours": 12,
+    "tags": [
+      "aws",
+      "cloud",
+      "ec2",
+      "s3",
+      "lambda"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "kubernetes-fundamentals",
+    "title": "Kubernetes Fundamentals",
+    "description": "Container orchestration with Kubernetes — pods, deployments, services, ConfigMaps, secrets, ingress controllers, and cluster management with kubectl.",
+    "skillsCovered": [
+      "kubernetes"
+    ],
+    "prerequisites": [
+      "docker-essentials"
+    ],
+    "domain": "devops",
+    "level": "advanced",
+    "durationHours": 14,
+    "tags": [
+      "kubernetes",
+      "k8s",
+      "orchestration",
+      "containers"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "terraform-infrastructure",
+    "title": "Terraform & Infrastructure as Code",
+    "description": "Provisioning and managing cloud infrastructure with Terraform — HCL syntax, providers, modules, state management, and CI/CD integration.",
+    "skillsCovered": [
+      "terraform"
+    ],
+    "prerequisites": [
+      "aws-fundamentals"
+    ],
+    "domain": "devops",
+    "level": "advanced",
+    "durationHours": 12,
+    "tags": [
+      "terraform",
+      "iac",
+      "infrastructure",
+      "automation"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "monitoring-observability",
+    "title": "Monitoring & Observability",
+    "description": "Building observable systems — Prometheus metrics, Grafana dashboards, structured logging, distributed tracing, alerting, and incident response.",
+    "skillsCovered": [
+      "monitoring"
+    ],
+    "prerequisites": [
+      "docker-essentials"
+    ],
+    "domain": "devops",
+    "level": "intermediate",
+    "durationHours": 9,
+    "tags": [
+      "monitoring",
+      "prometheus",
+      "grafana",
+      "observability"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "project-management-fundamentals",
+    "title": "Project Management Fundamentals",
+    "description": "Core project management — project lifecycle, scope definition, scheduling, risk management, stakeholder communication, and status reporting.",
+    "skillsCovered": [
+      "project-management"
+    ],
+    "prerequisites": [],
+    "domain": "operations",
+    "level": "beginner",
+    "durationHours": 7,
+    "tags": [
+      "project-management",
+      "planning",
+      "scheduling",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "agile-scrum-essentials",
+    "title": "Agile & Scrum Essentials",
+    "description": "Agile methodology and Scrum framework — sprints, ceremonies, user stories, backlogs, velocity, retrospectives, and Agile team dynamics.",
+    "skillsCovered": [
+      "agile",
+      "scrum"
+    ],
+    "prerequisites": [
+      "project-management-fundamentals"
+    ],
+    "domain": "operations",
+    "level": "intermediate",
+    "durationHours": 8,
+    "tags": [
+      "agile",
+      "scrum",
+      "sprints",
+      "methodology"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "supply-chain-fundamentals",
+    "title": "Supply Chain Management Fundamentals",
+    "description": "End-to-end supply chain operations — procurement, logistics, demand forecasting, supplier relationships, and supply chain risk management.",
+    "skillsCovered": [
+      "supply-chain"
+    ],
+    "prerequisites": [],
+    "domain": "operations",
+    "level": "beginner",
+    "durationHours": 8,
+    "tags": [
+      "supply-chain",
+      "logistics",
+      "procurement",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "warehouse-operations-basics",
+    "title": "Warehouse Operations & Inventory",
+    "description": "Warehouse management fundamentals — receiving, put-away, picking, packing, shipping, cycle counting, WMS systems, and inventory accuracy.",
+    "skillsCovered": [
+      "warehouse-ops",
+      "inventory-management"
+    ],
+    "prerequisites": [],
+    "domain": "operations",
+    "level": "beginner",
+    "durationHours": 6,
+    "tags": [
+      "warehouse",
+      "inventory",
+      "logistics",
+      "operations"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "health-safety-compliance",
+    "title": "Health, Safety & Compliance",
+    "description": "Workplace safety standards — OSHA regulations, hazard identification, PPE requirements, incident reporting, emergency procedures, and safety audits.",
+    "skillsCovered": [
+      "health-safety",
+      "quality-control"
+    ],
+    "prerequisites": [],
+    "domain": "operations",
+    "level": "beginner",
+    "durationHours": 5,
+    "tags": [
+      "safety",
+      "osha",
+      "compliance",
+      "workplace"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "process-improvement-lean",
+    "title": "Lean Process Improvement",
+    "description": "Lean and Six Sigma principles — waste elimination, value stream mapping, root cause analysis, DMAIC methodology, and building a continuous improvement culture.",
+    "skillsCovered": [
+      "process-improvement"
+    ],
+    "prerequisites": [
+      "project-management-fundamentals"
+    ],
+    "domain": "operations",
+    "level": "intermediate",
+    "durationHours": 10,
+    "tags": [
+      "lean",
+      "six-sigma",
+      "process",
+      "improvement"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "budget-financial-management",
+    "title": "Budgeting & Financial Management",
+    "description": "Operational finance for managers — budget planning, P&L interpretation, cost control, variance analysis, forecasting, and vendor cost negotiation.",
+    "skillsCovered": [
+      "budgeting",
+      "vendor-management"
+    ],
+    "prerequisites": [
+      "project-management-fundamentals"
+    ],
+    "domain": "operations",
+    "level": "intermediate",
+    "durationHours": 9,
+    "tags": [
+      "budgeting",
+      "finance",
+      "management",
+      "cost-control"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "communication-essentials",
+    "title": "Business Communication Essentials",
+    "description": "Effective workplace communication — professional writing, active listening, giving and receiving feedback, and adapting communication style.",
+    "skillsCovered": [
+      "communication",
+      "microsoft-office"
+    ],
+    "prerequisites": [],
+    "domain": "soft-skills",
+    "level": "beginner",
+    "durationHours": 5,
+    "tags": [
+      "communication",
+      "writing",
+      "workplace",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "customer-service-fundamentals",
+    "title": "Customer Service Fundamentals",
+    "description": "Delivering exceptional customer experiences — handling complaints, active listening, CRM systems, service level agreements, and customer satisfaction metrics.",
+    "skillsCovered": [
+      "customer-service",
+      "crm"
+    ],
+    "prerequisites": [],
+    "domain": "soft-skills",
+    "level": "beginner",
+    "durationHours": 5,
+    "tags": [
+      "customer-service",
+      "crm",
+      "support",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "hr-fundamentals",
+    "title": "HR Fundamentals",
+    "description": "Core human resources practices — employment law basics, onboarding, employee relations, performance management, HRIS systems, and HR compliance.",
+    "skillsCovered": [
+      "employee-relations",
+      "hris"
+    ],
+    "prerequisites": [],
+    "domain": "soft-skills",
+    "level": "beginner",
+    "durationHours": 7,
+    "tags": [
+      "hr",
+      "people",
+      "compliance",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "recruitment-essentials",
+    "title": "Recruitment & Talent Acquisition",
+    "description": "End-to-end recruiting — job analysis, sourcing strategies, screening, interviewing techniques, offer management, and onboarding coordination.",
+    "skillsCovered": [
+      "recruitment"
+    ],
+    "prerequisites": [
+      "hr-fundamentals"
+    ],
+    "domain": "soft-skills",
+    "level": "intermediate",
+    "durationHours": 8,
+    "tags": [
+      "recruitment",
+      "hiring",
+      "talent",
+      "hr"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "training-development-basics",
+    "title": "Training & Development",
+    "description": "Designing and delivering effective training programs — needs analysis, instructional design, facilitation skills, measuring training effectiveness.",
+    "skillsCovered": [
+      "training-development"
+    ],
+    "prerequisites": [
+      "hr-fundamentals"
+    ],
+    "domain": "soft-skills",
+    "level": "intermediate",
+    "durationHours": 8,
+    "tags": [
+      "training",
+      "learning",
+      "development",
+      "hr"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "leadership-essentials",
+    "title": "Leadership & Team Management",
+    "description": "Practical leadership skills — motivating teams, delegation, conflict resolution, coaching, conducting 1-on-1s, and building high-performing teams.",
+    "skillsCovered": [
+      "team-leadership",
+      "conflict-resolution"
+    ],
+    "prerequisites": [
+      "communication-essentials"
+    ],
+    "domain": "soft-skills",
+    "level": "intermediate",
+    "durationHours": 9,
+    "tags": [
+      "leadership",
+      "management",
+      "teams",
+      "coaching"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "public-speaking-presentations",
+    "title": "Public Speaking & Presentations",
+    "description": "Structuring and delivering compelling presentations — slide design, storytelling frameworks, handling Q&A, managing nerves, and executive communication.",
+    "skillsCovered": [
+      "public-speaking",
+      "negotiation"
+    ],
+    "prerequisites": [
+      "communication-essentials"
+    ],
+    "domain": "soft-skills",
+    "level": "intermediate",
+    "durationHours": 6,
+    "tags": [
+      "speaking",
+      "presentations",
+      "communication",
+      "influence"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "mongodb-essentials",
+    "title": "MongoDB & NoSQL Databases",
+    "description": "Document database design with MongoDB — collections, CRUD operations, aggregation pipelines, indexing strategies, and Mongoose ODM integration.",
+    "skillsCovered": [
+      "mongodb",
+      "redis",
+      "caching"
+    ],
+    "prerequisites": [
+      "sql-fundamentals"
+    ],
+    "domain": "backend",
+    "level": "intermediate",
+    "durationHours": 9,
+    "tags": [
+      "mongodb",
+      "nosql",
+      "databases",
+      "caching"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "java-fundamentals",
+    "title": "Java Fundamentals",
+    "description": "Object-oriented programming with Java — classes, interfaces, inheritance, collections, exception handling, and the Java ecosystem.",
+    "skillsCovered": [
+      "java"
+    ],
+    "prerequisites": [],
+    "domain": "backend",
+    "level": "beginner",
+    "durationHours": 10,
+    "tags": [
+      "java",
+      "oop",
+      "programming",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "spring-boot-development",
+    "title": "Spring Boot Development",
+    "description": "Enterprise Java applications with Spring Boot — REST APIs, dependency injection, JPA, Spring Security, and microservice patterns.",
+    "skillsCovered": [
+      "springboot"
+    ],
+    "prerequisites": [
+      "java-fundamentals"
+    ],
+    "domain": "backend",
+    "level": "intermediate",
+    "durationHours": 14,
+    "tags": [
+      "spring-boot",
+      "java",
+      "enterprise",
+      "api"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "etl-data-engineering",
+    "title": "ETL & Data Pipelines",
+    "description": "Building robust data pipelines — ETL design patterns, Apache Spark for large-scale processing, data quality checks, and pipeline orchestration.",
+    "skillsCovered": [
+      "etl",
+      "spark"
+    ],
+    "prerequisites": [
+      "python-for-data"
+    ],
+    "domain": "data",
+    "level": "advanced",
+    "durationHours": 14,
+    "tags": [
+      "etl",
+      "spark",
+      "pipelines",
+      "data-engineering"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "azure-fundamentals",
+    "title": "Microsoft Azure Fundamentals",
+    "description": "Core Azure services — Virtual Machines, Azure Storage, Azure SQL, App Service, Azure DevOps, and the Azure Active Directory identity platform.",
+    "skillsCovered": [
+      "azure",
+      "devops-practices"
+    ],
+    "prerequisites": [
+      "cloud-fundamentals"
+    ],
+    "domain": "devops",
+    "level": "intermediate",
+    "durationHours": 10,
+    "tags": [
+      "azure",
+      "microsoft",
+      "cloud",
+      "devops"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "networking-security",
+    "title": "Networking & Security Fundamentals",
+    "description": "Network fundamentals and security — TCP/IP, DNS, HTTP/S, VPCs, load balancers, firewalls, IAM, and cloud security best practices.",
+    "skillsCovered": [
+      "networking",
+      "security",
+      "nginx"
+    ],
+    "prerequisites": [
+      "cloud-fundamentals"
+    ],
+    "domain": "devops",
+    "level": "intermediate",
+    "durationHours": 10,
+    "tags": [
+      "networking",
+      "security",
+      "cloud",
+      "infrastructure"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "serverless-development",
+    "title": "Serverless Architecture",
+    "description": "Event-driven serverless applications — AWS Lambda, API Gateway, serverless frameworks, cold starts, cost optimization, and monitoring serverless systems.",
+    "skillsCovered": [
+      "serverless"
+    ],
+    "prerequisites": [
+      "aws-fundamentals"
+    ],
+    "domain": "devops",
+    "level": "intermediate",
+    "durationHours": 8,
+    "tags": [
+      "serverless",
+      "lambda",
+      "aws",
+      "faas"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "sap-fundamentals",
+    "title": "SAP ERP Fundamentals",
+    "description": "Introduction to SAP ERP — navigating the SAP interface, core modules (MM, SD, FI), master data concepts, and basic transaction workflows.",
+    "skillsCovered": [
+      "sap"
+    ],
+    "prerequisites": [],
+    "domain": "operations",
+    "level": "beginner",
+    "durationHours": 8,
+    "tags": [
+      "sap",
+      "erp",
+      "enterprise",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "forklift-equipment-safety",
+    "title": "Forklift & Equipment Safety",
+    "description": "Forklift operation certification preparation — pre-operation checks, safe load handling, pedestrian safety, refueling, and equipment maintenance basics.",
+    "skillsCovered": [
+      "forklift",
+      "health-safety"
+    ],
+    "prerequisites": [],
+    "domain": "operations",
+    "level": "beginner",
+    "durationHours": 4,
+    "tags": [
+      "forklift",
+      "safety",
+      "equipment",
+      "certification"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  },
+  {
+    "courseId": "productivity-essentials",
+    "title": "Productivity & Time Management",
+    "description": "Personal productivity systems — time blocking, task prioritization frameworks, data entry best practices, Microsoft 365 productivity tools, and managing workload effectively.",
+    "skillsCovered": [
+      "time-management",
+      "data-entry",
+      "problem-solving"
+    ],
+    "prerequisites": [],
+    "domain": "soft-skills",
+    "level": "beginner",
+    "durationHours": 4,
+    "tags": [
+      "productivity",
+      "time-management",
+      "organization",
+      "beginner-friendly"
+    ],
+    "provider": "Internal",
+    "url": null,
+    "isActive": true
+  }
+]

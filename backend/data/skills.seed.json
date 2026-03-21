@@ -1,0 +1,1576 @@
+[
+  {
+    "skillId": "html",
+    "canonicalName": "HTML",
+    "aliases": [
+      "HTML5",
+      "html5",
+      "HyperText Markup Language",
+      "html"
+    ],
+    "domain": "frontend",
+    "category": "markup",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "css",
+    "canonicalName": "CSS",
+    "aliases": [
+      "CSS3",
+      "css3",
+      "Cascading Style Sheets",
+      "css"
+    ],
+    "domain": "frontend",
+    "category": "markup",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "javascript",
+    "canonicalName": "JavaScript",
+    "aliases": [
+      "JS",
+      "js",
+      "Javascript",
+      "ECMAScript",
+      "ES6",
+      "ES2015"
+    ],
+    "domain": "frontend",
+    "category": "programming-languages",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "typescript",
+    "canonicalName": "TypeScript",
+    "aliases": [
+      "TS",
+      "ts",
+      "Typescript",
+      "typescript"
+    ],
+    "domain": "frontend",
+    "category": "programming-languages",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "react",
+    "canonicalName": "React",
+    "aliases": [
+      "React.js",
+      "ReactJS",
+      "React JS",
+      "react-dom",
+      "react.js",
+      "reactjs"
+    ],
+    "domain": "frontend",
+    "category": "javascript-frameworks",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "vue",
+    "canonicalName": "Vue.js",
+    "aliases": [
+      "Vue",
+      "VueJS",
+      "Vue JS",
+      "vue.js",
+      "vuejs",
+      "vue3"
+    ],
+    "domain": "frontend",
+    "category": "javascript-frameworks",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "angular",
+    "canonicalName": "Angular",
+    "aliases": [
+      "AngularJS",
+      "Angular.js",
+      "angular2",
+      "angular4",
+      "angular cli"
+    ],
+    "domain": "frontend",
+    "category": "javascript-frameworks",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "nextjs",
+    "canonicalName": "Next.js",
+    "aliases": [
+      "NextJS",
+      "Next JS",
+      "next.js",
+      "nextjs"
+    ],
+    "domain": "frontend",
+    "category": "javascript-frameworks",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "tailwind",
+    "canonicalName": "Tailwind CSS",
+    "aliases": [
+      "Tailwind",
+      "tailwindcss",
+      "tailwind css",
+      "TailwindCSS"
+    ],
+    "domain": "frontend",
+    "category": "css-frameworks",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "sass",
+    "canonicalName": "Sass",
+    "aliases": [
+      "SASS",
+      "SCSS",
+      "scss",
+      "sass",
+      "Sass/SCSS"
+    ],
+    "domain": "frontend",
+    "category": "css-frameworks",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "webpack",
+    "canonicalName": "Webpack",
+    "aliases": [
+      "webpack",
+      "web pack",
+      "webpack bundler"
+    ],
+    "domain": "frontend",
+    "category": "build-tools",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "vite",
+    "canonicalName": "Vite",
+    "aliases": [
+      "vite",
+      "vite.js",
+      "vitejs"
+    ],
+    "domain": "frontend",
+    "category": "build-tools",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "redux",
+    "canonicalName": "Redux",
+    "aliases": [
+      "redux",
+      "Redux.js",
+      "redux toolkit",
+      "RTK",
+      "react-redux"
+    ],
+    "domain": "frontend",
+    "category": "state-management",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "responsive-design",
+    "canonicalName": "Responsive Design",
+    "aliases": [
+      "responsive web design",
+      "RWD",
+      "mobile-first design",
+      "responsive design",
+      "responsive layout"
+    ],
+    "domain": "frontend",
+    "category": "design-principles",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "rest-api",
+    "canonicalName": "REST API",
+    "aliases": [
+      "REST",
+      "RESTful API",
+      "RESTful",
+      "REST APIs",
+      "restful services",
+      "rest api"
+    ],
+    "domain": "frontend",
+    "category": "api-integration",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "graphql",
+    "canonicalName": "GraphQL",
+    "aliases": [
+      "graphql",
+      "GraphQL API",
+      "graph ql",
+      "GQL"
+    ],
+    "domain": "frontend",
+    "category": "api-integration",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "jest",
+    "canonicalName": "Jest",
+    "aliases": [
+      "jest",
+      "jest testing",
+      "jest.js"
+    ],
+    "domain": "frontend",
+    "category": "testing",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "figma",
+    "canonicalName": "Figma",
+    "aliases": [
+      "figma",
+      "Figma design",
+      "figma prototyping"
+    ],
+    "domain": "frontend",
+    "category": "design-tools",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1254"
+  },
+  {
+    "skillId": "python",
+    "canonicalName": "Python",
+    "aliases": [
+      "python3",
+      "Python 3",
+      "py",
+      "Python2",
+      "python programming"
+    ],
+    "domain": "backend",
+    "category": "programming-languages",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "nodejs",
+    "canonicalName": "Node.js",
+    "aliases": [
+      "Node",
+      "node",
+      "NodeJS",
+      "node.js",
+      "Node JS"
+    ],
+    "domain": "backend",
+    "category": "runtime-environments",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "express",
+    "canonicalName": "Express.js",
+    "aliases": [
+      "Express",
+      "express",
+      "expressjs",
+      "Express JS",
+      "express.js"
+    ],
+    "domain": "backend",
+    "category": "web-frameworks",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "django",
+    "canonicalName": "Django",
+    "aliases": [
+      "django",
+      "Django framework",
+      "Django REST",
+      "django web"
+    ],
+    "domain": "backend",
+    "category": "web-frameworks",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "fastapi",
+    "canonicalName": "FastAPI",
+    "aliases": [
+      "fastapi",
+      "fast api",
+      "FastAPI framework"
+    ],
+    "domain": "backend",
+    "category": "web-frameworks",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "java",
+    "canonicalName": "Java",
+    "aliases": [
+      "java",
+      "Java SE",
+      "Java EE",
+      "Core Java",
+      "java programming"
+    ],
+    "domain": "backend",
+    "category": "programming-languages",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "springboot",
+    "canonicalName": "Spring Boot",
+    "aliases": [
+      "Spring Boot",
+      "spring-boot",
+      "springboot",
+      "Spring Framework",
+      "Spring MVC"
+    ],
+    "domain": "backend",
+    "category": "web-frameworks",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "sql",
+    "canonicalName": "SQL",
+    "aliases": [
+      "sql",
+      "Structured Query Language",
+      "SQL queries",
+      "relational SQL"
+    ],
+    "domain": "backend",
+    "category": "databases",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "postgresql",
+    "canonicalName": "PostgreSQL",
+    "aliases": [
+      "Postgres",
+      "postgres",
+      "PostgreSQL",
+      "postgreSQL",
+      "pgSQL"
+    ],
+    "domain": "backend",
+    "category": "databases",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "mysql",
+    "canonicalName": "MySQL",
+    "aliases": [
+      "mysql",
+      "MySQL database",
+      "my sql",
+      "MySQL Server"
+    ],
+    "domain": "backend",
+    "category": "databases",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "mongodb",
+    "canonicalName": "MongoDB",
+    "aliases": [
+      "mongo",
+      "Mongo",
+      "mongodb",
+      "MongoDB Atlas",
+      "NoSQL MongoDB"
+    ],
+    "domain": "backend",
+    "category": "databases",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "redis",
+    "canonicalName": "Redis",
+    "aliases": [
+      "redis",
+      "Redis cache",
+      "Redis DB",
+      "redis caching"
+    ],
+    "domain": "backend",
+    "category": "databases",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "git",
+    "canonicalName": "Git",
+    "aliases": [
+      "git",
+      "Git version control",
+      "git scm",
+      "source control git"
+    ],
+    "domain": "backend",
+    "category": "version-control",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "microservices",
+    "canonicalName": "Microservices",
+    "aliases": [
+      "microservices",
+      "microservice architecture",
+      "micro services",
+      "service-oriented"
+    ],
+    "domain": "backend",
+    "category": "architecture",
+    "level": "advanced",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "api-design",
+    "canonicalName": "API Design",
+    "aliases": [
+      "API Design",
+      "api design",
+      "API development",
+      "API architecture",
+      "web API design"
+    ],
+    "domain": "backend",
+    "category": "architecture",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "authentication",
+    "canonicalName": "Authentication & Authorization",
+    "aliases": [
+      "authentication",
+      "authorization",
+      "JWT",
+      "OAuth",
+      "OAuth2",
+      "auth",
+      "JWT auth"
+    ],
+    "domain": "backend",
+    "category": "security",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "unit-testing",
+    "canonicalName": "Unit Testing",
+    "aliases": [
+      "unit testing",
+      "unit tests",
+      "TDD",
+      "test driven development",
+      "automated testing"
+    ],
+    "domain": "backend",
+    "category": "testing",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "linux",
+    "canonicalName": "Linux",
+    "aliases": [
+      "linux",
+      "Linux OS",
+      "Ubuntu",
+      "unix",
+      "bash scripting",
+      "shell scripting",
+      "Linux CLI"
+    ],
+    "domain": "backend",
+    "category": "operating-systems",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "system-design",
+    "canonicalName": "System Design",
+    "aliases": [
+      "system design",
+      "distributed systems",
+      "systems architecture",
+      "high-level design"
+    ],
+    "domain": "backend",
+    "category": "architecture",
+    "level": "advanced",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "message-queues",
+    "canonicalName": "Message Queues",
+    "aliases": [
+      "message queues",
+      "RabbitMQ",
+      "Kafka",
+      "Apache Kafka",
+      "message broker",
+      "event streaming"
+    ],
+    "domain": "backend",
+    "category": "architecture",
+    "level": "advanced",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "caching",
+    "canonicalName": "Caching",
+    "aliases": [
+      "caching",
+      "cache management",
+      "CDN caching",
+      "server-side caching",
+      "cache strategies"
+    ],
+    "domain": "backend",
+    "category": "performance",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "golang",
+    "canonicalName": "Go",
+    "aliases": [
+      "golang",
+      "go lang",
+      "Go language",
+      "Go programming"
+    ],
+    "domain": "backend",
+    "category": "programming-languages",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1252"
+  },
+  {
+    "skillId": "data-analysis",
+    "canonicalName": "Data Analysis",
+    "aliases": [
+      "data analysis",
+      "data analytics",
+      "analytical skills",
+      "data interpretation"
+    ],
+    "domain": "data",
+    "category": "core-analytics",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "pandas",
+    "canonicalName": "Pandas",
+    "aliases": [
+      "pandas",
+      "pandas library",
+      "python pandas",
+      "pd"
+    ],
+    "domain": "data",
+    "category": "data-manipulation",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "numpy",
+    "canonicalName": "NumPy",
+    "aliases": [
+      "numpy",
+      "NumPy",
+      "num py",
+      "np",
+      "numerical python"
+    ],
+    "domain": "data",
+    "category": "data-manipulation",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "excel",
+    "canonicalName": "Microsoft Excel",
+    "aliases": [
+      "Excel",
+      "excel",
+      "MS Excel",
+      "Microsoft Excel",
+      "spreadsheets",
+      "xlsx"
+    ],
+    "domain": "data",
+    "category": "data-tools",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-2041"
+  },
+  {
+    "skillId": "tableau",
+    "canonicalName": "Tableau",
+    "aliases": [
+      "tableau",
+      "Tableau Desktop",
+      "Tableau Server",
+      "Tableau Public"
+    ],
+    "domain": "data",
+    "category": "visualization",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "power-bi",
+    "canonicalName": "Power BI",
+    "aliases": [
+      "Power BI",
+      "PowerBI",
+      "power bi",
+      "Microsoft Power BI",
+      "PBIX"
+    ],
+    "domain": "data",
+    "category": "visualization",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "machine-learning",
+    "canonicalName": "Machine Learning",
+    "aliases": [
+      "machine learning",
+      "ML",
+      "ml",
+      "supervised learning",
+      "unsupervised learning"
+    ],
+    "domain": "data",
+    "category": "ml-ai",
+    "level": "advanced",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "statistics",
+    "canonicalName": "Statistics",
+    "aliases": [
+      "statistics",
+      "statistical analysis",
+      "statistical modeling",
+      "probability",
+      "stats"
+    ],
+    "domain": "data",
+    "category": "core-analytics",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-2041"
+  },
+  {
+    "skillId": "r-programming",
+    "canonicalName": "R",
+    "aliases": [
+      "R",
+      "R programming",
+      "R language",
+      "R stats",
+      "rstudio"
+    ],
+    "domain": "data",
+    "category": "programming-languages",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-2041"
+  },
+  {
+    "skillId": "data-visualization",
+    "canonicalName": "Data Visualization",
+    "aliases": [
+      "data visualization",
+      "data viz",
+      "chart creation",
+      "dashboard design",
+      "reporting"
+    ],
+    "domain": "data",
+    "category": "visualization",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "etl",
+    "canonicalName": "ETL",
+    "aliases": [
+      "ETL",
+      "etl",
+      "Extract Transform Load",
+      "data pipelines",
+      "data ingestion",
+      "ETL pipelines"
+    ],
+    "domain": "data",
+    "category": "data-engineering",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "data-warehousing",
+    "canonicalName": "Data Warehousing",
+    "aliases": [
+      "data warehouse",
+      "data warehousing",
+      "DWH",
+      "snowflake",
+      "Snowflake",
+      "Redshift",
+      "BigQuery"
+    ],
+    "domain": "data",
+    "category": "data-engineering",
+    "level": "advanced",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "scikit-learn",
+    "canonicalName": "Scikit-learn",
+    "aliases": [
+      "scikit-learn",
+      "sklearn",
+      "scikit learn",
+      "scikit"
+    ],
+    "domain": "data",
+    "category": "ml-ai",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "sql-analytics",
+    "canonicalName": "SQL for Analytics",
+    "aliases": [
+      "SQL analytics",
+      "analytical SQL",
+      "SQL reporting",
+      "SQL for data analysis",
+      "advanced SQL"
+    ],
+    "domain": "data",
+    "category": "databases",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "deep-learning",
+    "canonicalName": "Deep Learning",
+    "aliases": [
+      "deep learning",
+      "neural networks",
+      "DL",
+      "TensorFlow",
+      "PyTorch",
+      "keras"
+    ],
+    "domain": "data",
+    "category": "ml-ai",
+    "level": "advanced",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "data-cleaning",
+    "canonicalName": "Data Cleaning",
+    "aliases": [
+      "data cleaning",
+      "data wrangling",
+      "data preprocessing",
+      "data quality",
+      "feature engineering"
+    ],
+    "domain": "data",
+    "category": "core-analytics",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "looker",
+    "canonicalName": "Looker",
+    "aliases": [
+      "looker",
+      "Looker Studio",
+      "Google Looker",
+      "LookML"
+    ],
+    "domain": "data",
+    "category": "visualization",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "spark",
+    "canonicalName": "Apache Spark",
+    "aliases": [
+      "Spark",
+      "spark",
+      "Apache Spark",
+      "PySpark",
+      "pyspark",
+      "spark streaming"
+    ],
+    "domain": "data",
+    "category": "data-engineering",
+    "level": "advanced",
+    "source": "O*NET 28.2 \u2014 SOC 15-2051"
+  },
+  {
+    "skillId": "docker",
+    "canonicalName": "Docker",
+    "aliases": [
+      "docker",
+      "Docker containers",
+      "Docker Desktop",
+      "containerization",
+      "docker-compose"
+    ],
+    "domain": "devops",
+    "category": "containerization",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "kubernetes",
+    "canonicalName": "Kubernetes",
+    "aliases": [
+      "kubernetes",
+      "k8s",
+      "K8s",
+      "kubectl",
+      "Kubernetes cluster",
+      "container orchestration"
+    ],
+    "domain": "devops",
+    "category": "orchestration",
+    "level": "advanced",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "cicd",
+    "canonicalName": "CI/CD",
+    "aliases": [
+      "CI/CD",
+      "cicd",
+      "continuous integration",
+      "continuous deployment",
+      "continuous delivery",
+      "GitHub Actions",
+      "Jenkins",
+      "GitLab CI"
+    ],
+    "domain": "devops",
+    "category": "automation",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "aws",
+    "canonicalName": "AWS",
+    "aliases": [
+      "AWS",
+      "Amazon Web Services",
+      "aws cloud",
+      "Amazon AWS",
+      "EC2",
+      "S3",
+      "Lambda AWS"
+    ],
+    "domain": "devops",
+    "category": "cloud-platforms",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "azure",
+    "canonicalName": "Microsoft Azure",
+    "aliases": [
+      "Azure",
+      "azure",
+      "Microsoft Azure",
+      "Azure cloud",
+      "Azure DevOps"
+    ],
+    "domain": "devops",
+    "category": "cloud-platforms",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "gcp",
+    "canonicalName": "Google Cloud Platform",
+    "aliases": [
+      "GCP",
+      "gcp",
+      "Google Cloud",
+      "Google Cloud Platform",
+      "GKE",
+      "Cloud Run"
+    ],
+    "domain": "devops",
+    "category": "cloud-platforms",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "terraform",
+    "canonicalName": "Terraform",
+    "aliases": [
+      "terraform",
+      "Terraform IaC",
+      "terraform cloud",
+      "infrastructure as code terraform"
+    ],
+    "domain": "devops",
+    "category": "infrastructure-as-code",
+    "level": "advanced",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "ansible",
+    "canonicalName": "Ansible",
+    "aliases": [
+      "ansible",
+      "Ansible automation",
+      "ansible playbook",
+      "configuration management ansible"
+    ],
+    "domain": "devops",
+    "category": "configuration-management",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "monitoring",
+    "canonicalName": "Monitoring & Observability",
+    "aliases": [
+      "monitoring",
+      "Prometheus",
+      "Grafana",
+      "observability",
+      "ELK stack",
+      "Datadog",
+      "New Relic",
+      "application monitoring"
+    ],
+    "domain": "devops",
+    "category": "observability",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "networking",
+    "canonicalName": "Networking",
+    "aliases": [
+      "networking",
+      "TCP/IP",
+      "DNS",
+      "network protocols",
+      "VPC",
+      "load balancing",
+      "network fundamentals"
+    ],
+    "domain": "devops",
+    "category": "infrastructure",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "security",
+    "canonicalName": "Security & Compliance",
+    "aliases": [
+      "security",
+      "cybersecurity",
+      "cloud security",
+      "DevSecOps",
+      "security compliance",
+      "IAM"
+    ],
+    "domain": "devops",
+    "category": "security",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1212"
+  },
+  {
+    "skillId": "helm",
+    "canonicalName": "Helm",
+    "aliases": [
+      "helm",
+      "Helm charts",
+      "helm chart",
+      "kubernetes helm"
+    ],
+    "domain": "devops",
+    "category": "orchestration",
+    "level": "advanced",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "nginx",
+    "canonicalName": "Nginx",
+    "aliases": [
+      "nginx",
+      "NGINX",
+      "nginx server",
+      "nginx proxy",
+      "reverse proxy"
+    ],
+    "domain": "devops",
+    "category": "infrastructure",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "cloud-fundamentals",
+    "canonicalName": "Cloud Fundamentals",
+    "aliases": [
+      "cloud computing",
+      "cloud fundamentals",
+      "cloud concepts",
+      "IaaS",
+      "PaaS",
+      "SaaS"
+    ],
+    "domain": "devops",
+    "category": "cloud-platforms",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "devops-practices",
+    "canonicalName": "DevOps Practices",
+    "aliases": [
+      "DevOps",
+      "devops",
+      "DevOps culture",
+      "site reliability",
+      "SRE",
+      "platform engineering"
+    ],
+    "domain": "devops",
+    "category": "methodology",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "bash",
+    "canonicalName": "Bash Scripting",
+    "aliases": [
+      "bash",
+      "bash scripting",
+      "shell scripting",
+      "bash script",
+      "sh scripting"
+    ],
+    "domain": "devops",
+    "category": "scripting",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "serverless",
+    "canonicalName": "Serverless",
+    "aliases": [
+      "serverless",
+      "AWS Lambda",
+      "serverless architecture",
+      "FaaS",
+      "serverless functions",
+      "cloud functions"
+    ],
+    "domain": "devops",
+    "category": "cloud-platforms",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "version-control",
+    "canonicalName": "Version Control",
+    "aliases": [
+      "version control",
+      "git flow",
+      "GitHub",
+      "GitLab",
+      "Bitbucket",
+      "source control",
+      "branching strategy"
+    ],
+    "domain": "devops",
+    "category": "version-control",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 15-1244"
+  },
+  {
+    "skillId": "project-management",
+    "canonicalName": "Project Management",
+    "aliases": [
+      "project management",
+      "PM",
+      "project planning",
+      "project coordination",
+      "project delivery"
+    ],
+    "domain": "operations",
+    "category": "management",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 13-1082"
+  },
+  {
+    "skillId": "agile",
+    "canonicalName": "Agile",
+    "aliases": [
+      "Agile",
+      "agile methodology",
+      "agile framework",
+      "agile principles",
+      "agile development"
+    ],
+    "domain": "operations",
+    "category": "methodology",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 13-1082"
+  },
+  {
+    "skillId": "scrum",
+    "canonicalName": "Scrum",
+    "aliases": [
+      "Scrum",
+      "scrum methodology",
+      "scrum master",
+      "sprint planning",
+      "scrum ceremonies"
+    ],
+    "domain": "operations",
+    "category": "methodology",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 13-1082"
+  },
+  {
+    "skillId": "supply-chain",
+    "canonicalName": "Supply Chain Management",
+    "aliases": [
+      "supply chain",
+      "supply chain management",
+      "SCM",
+      "logistics",
+      "procurement",
+      "inventory logistics"
+    ],
+    "domain": "operations",
+    "category": "logistics",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 11-1021"
+  },
+  {
+    "skillId": "inventory-management",
+    "canonicalName": "Inventory Management",
+    "aliases": [
+      "inventory management",
+      "inventory control",
+      "stock management",
+      "warehouse inventory",
+      "SKU management"
+    ],
+    "domain": "operations",
+    "category": "logistics",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 43-5061"
+  },
+  {
+    "skillId": "sap",
+    "canonicalName": "SAP",
+    "aliases": [
+      "SAP",
+      "sap",
+      "SAP ERP",
+      "SAP S/4HANA",
+      "SAP system",
+      "SAP modules"
+    ],
+    "domain": "operations",
+    "category": "enterprise-software",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 11-1021"
+  },
+  {
+    "skillId": "process-improvement",
+    "canonicalName": "Process Improvement",
+    "aliases": [
+      "process improvement",
+      "process optimization",
+      "lean",
+      "lean management",
+      "Six Sigma",
+      "continuous improvement"
+    ],
+    "domain": "operations",
+    "category": "management",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 11-1021"
+  },
+  {
+    "skillId": "budgeting",
+    "canonicalName": "Budgeting & Financial Planning",
+    "aliases": [
+      "budgeting",
+      "budget management",
+      "financial planning",
+      "cost management",
+      "P&L",
+      "profit and loss"
+    ],
+    "domain": "operations",
+    "category": "finance",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 11-1021"
+  },
+  {
+    "skillId": "health-safety",
+    "canonicalName": "Health & Safety Compliance",
+    "aliases": [
+      "health and safety",
+      "OSHA",
+      "workplace safety",
+      "HSE",
+      "safety compliance",
+      "safety regulations"
+    ],
+    "domain": "operations",
+    "category": "compliance",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 43-5061"
+  },
+  {
+    "skillId": "team-leadership",
+    "canonicalName": "Team Leadership",
+    "aliases": [
+      "team leadership",
+      "team management",
+      "people management",
+      "staff management",
+      "leading teams"
+    ],
+    "domain": "operations",
+    "category": "management",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 11-1021"
+  },
+  {
+    "skillId": "vendor-management",
+    "canonicalName": "Vendor Management",
+    "aliases": [
+      "vendor management",
+      "supplier management",
+      "vendor relations",
+      "third party management",
+      "contract management"
+    ],
+    "domain": "operations",
+    "category": "procurement",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 11-1021"
+  },
+  {
+    "skillId": "warehouse-ops",
+    "canonicalName": "Warehouse Operations",
+    "aliases": [
+      "warehouse operations",
+      "warehouse management",
+      "WMS",
+      "warehouse system",
+      "pick and pack",
+      "fulfillment operations"
+    ],
+    "domain": "operations",
+    "category": "logistics",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 43-5061"
+  },
+  {
+    "skillId": "forklift",
+    "canonicalName": "Forklift Operation",
+    "aliases": [
+      "forklift",
+      "forklift operation",
+      "forklift certification",
+      "forklift operator",
+      "reach truck",
+      "pallet jack"
+    ],
+    "domain": "operations",
+    "category": "equipment",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 43-5061"
+  },
+  {
+    "skillId": "quality-control",
+    "canonicalName": "Quality Control",
+    "aliases": [
+      "quality control",
+      "QC",
+      "quality assurance",
+      "QA",
+      "quality inspection",
+      "product quality"
+    ],
+    "domain": "operations",
+    "category": "compliance",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 43-5061"
+  },
+  {
+    "skillId": "communication",
+    "canonicalName": "Communication",
+    "aliases": [
+      "communication",
+      "verbal communication",
+      "written communication",
+      "interpersonal communication",
+      "business communication"
+    ],
+    "domain": "soft-skills",
+    "category": "interpersonal",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 13-1071"
+  },
+  {
+    "skillId": "problem-solving",
+    "canonicalName": "Problem Solving",
+    "aliases": [
+      "problem solving",
+      "critical thinking",
+      "analytical thinking",
+      "troubleshooting",
+      "problem-solving skills"
+    ],
+    "domain": "soft-skills",
+    "category": "cognitive",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 13-1071"
+  },
+  {
+    "skillId": "customer-service",
+    "canonicalName": "Customer Service",
+    "aliases": [
+      "customer service",
+      "customer support",
+      "client service",
+      "customer relations",
+      "customer care"
+    ],
+    "domain": "soft-skills",
+    "category": "service",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 41-3099"
+  },
+  {
+    "skillId": "recruitment",
+    "canonicalName": "Recruitment",
+    "aliases": [
+      "recruitment",
+      "hiring",
+      "talent acquisition",
+      "sourcing candidates",
+      "recruiting",
+      "talent sourcing"
+    ],
+    "domain": "soft-skills",
+    "category": "hr",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 13-1071"
+  },
+  {
+    "skillId": "employee-relations",
+    "canonicalName": "Employee Relations",
+    "aliases": [
+      "employee relations",
+      "ER",
+      "HR relations",
+      "people relations",
+      "employee engagement",
+      "HR management"
+    ],
+    "domain": "soft-skills",
+    "category": "hr",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 13-1071"
+  },
+  {
+    "skillId": "training-development",
+    "canonicalName": "Training & Development",
+    "aliases": [
+      "training and development",
+      "L&D",
+      "learning and development",
+      "employee training",
+      "staff development"
+    ],
+    "domain": "soft-skills",
+    "category": "hr",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 13-1071"
+  },
+  {
+    "skillId": "conflict-resolution",
+    "canonicalName": "Conflict Resolution",
+    "aliases": [
+      "conflict resolution",
+      "mediation",
+      "dispute resolution",
+      "conflict management",
+      "workplace conflict"
+    ],
+    "domain": "soft-skills",
+    "category": "interpersonal",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 13-1071"
+  },
+  {
+    "skillId": "public-speaking",
+    "canonicalName": "Public Speaking",
+    "aliases": [
+      "public speaking",
+      "presentations",
+      "presentation skills",
+      "pitching",
+      "speaking skills"
+    ],
+    "domain": "soft-skills",
+    "category": "communication",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 11-2031"
+  },
+  {
+    "skillId": "time-management",
+    "canonicalName": "Time Management",
+    "aliases": [
+      "time management",
+      "task prioritization",
+      "scheduling",
+      "deadline management",
+      "workload management"
+    ],
+    "domain": "soft-skills",
+    "category": "productivity",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 13-1071"
+  },
+  {
+    "skillId": "negotiation",
+    "canonicalName": "Negotiation",
+    "aliases": [
+      "negotiation",
+      "negotiation skills",
+      "contract negotiation",
+      "salary negotiation",
+      "deal-making"
+    ],
+    "domain": "soft-skills",
+    "category": "interpersonal",
+    "level": "intermediate",
+    "source": "O*NET 28.2 \u2014 SOC 11-2031"
+  },
+  {
+    "skillId": "microsoft-office",
+    "canonicalName": "Microsoft Office",
+    "aliases": [
+      "Microsoft Office",
+      "MS Office",
+      "Word",
+      "PowerPoint",
+      "Office Suite",
+      "Microsoft 365"
+    ],
+    "domain": "soft-skills",
+    "category": "productivity-tools",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 13-1071"
+  },
+  {
+    "skillId": "data-entry",
+    "canonicalName": "Data Entry",
+    "aliases": [
+      "data entry",
+      "data input",
+      "record keeping",
+      "database entry",
+      "data recording"
+    ],
+    "domain": "soft-skills",
+    "category": "administrative",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 43-5061"
+  },
+  {
+    "skillId": "crm",
+    "canonicalName": "CRM",
+    "aliases": [
+      "CRM",
+      "Salesforce",
+      "HubSpot",
+      "customer relationship management",
+      "CRM software",
+      "CRM tools"
+    ],
+    "domain": "soft-skills",
+    "category": "service",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 41-3099"
+  },
+  {
+    "skillId": "hris",
+    "canonicalName": "HRIS",
+    "aliases": [
+      "HRIS",
+      "HR systems",
+      "HR software",
+      "Workday",
+      "BambooHR",
+      "human resources information system"
+    ],
+    "domain": "soft-skills",
+    "category": "hr",
+    "level": "foundational",
+    "source": "O*NET 28.2 \u2014 SOC 13-1071"
+  }
+]
