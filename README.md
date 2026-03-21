@@ -210,7 +210,7 @@ Ordered roadmap with reasoning traces
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/onboarding-engine.git
+git clone https://github.com/Satvik-art-creator/Onboarding-Engine.git
 cd onboarding-engine
 ```
 
